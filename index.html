@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>앱 소개 · Auto Creator</title>
+    <meta
+      name="description"
+      content="Auto Creator는 채널 운영자가 로컬에서 쇼츠를 제작하고 직접 승인한 영상을 YouTube에 예약 게시하는 데스크톱 도구입니다. 앱 소개"
+    />
+    <meta name="referrer" content="no-referrer" />
+    <link rel="stylesheet" href="/app.css" />
+  </head>
+  <body>
+    <header>
+      <a class="logo" href="/"
+        ><svg aria-hidden="true" width="35" height="35" viewBox="0 0 36 36">
+          <rect width="36" height="36" rx="11" fill="#82f4c9" />
+          <path fill="#0b1818" d="M10 8l14 10-14 10zM24 9h3v18h-3z" /></svg
+        >Auto Creator</a
+      >
+      <nav>
+        <a href="/" aria-current="page">앱 소개</a><a href="/privacy/">개인정보처리방침</a
+        ><a href="/terms/">이용약관</a>
+      </nav>
+    </header>
+    <main>
+      <section class="hero">
+        <div>
+          <span class="label">YouTube 쇼츠 제작 도구</span>
+          <h1>영상은 내 컴퓨터에서,<br />게시는 <em>내 승인으로.</em></h1>
+          <p>
+            Auto Creator는 채널 운영자가 뉴스 소재를 고르고, 쇼츠를 편집하고, 직접 승인한 영상을 YouTube에 올리는 로컬
+            데스크톱 앱입니다.
+          </p>
+          <a class="button" href="#access">YouTube 연결 방식 보기</a>
+        </div>
+        <div class="studio" aria-label="예약 화면 예시">
+          <div class="line"><b>게시 일정</b><small>화면 예시</small></div>
+          <div class="project">
+            <div class="art" aria-hidden="true">
+              <svg viewBox="0 0 120 200">
+                <circle cx="86" cy="49" r="23" fill="#ffcf76" />
+                <path fill="#42bbaf" d="M0 53L90 166H0" />
+                <path fill="#26716f" d="M120 60L0 184V200H120" />
+                <path fill="#092f36" d="M0 105L120 180V200H0" />
+                <path d="M52 85l22 14-22 14z" fill="white" />
+              </svg>
+            </div>
+            <div class="track">
+              <b>오늘의 시사 한 컷</b><small>세로 영상 · 9:16</small>
+              <div class="frames"></div>
+              <div class="audio"></div>
+              <div class="line"><em>승인 완료</em><b>18:30 예약</b></div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="info" id="access">
+        <h2>YouTube 연결과 권한</h2>
+        <p>
+          이 사이트는 앱을 소개합니다. 로그인과 영상 관리는 운영자 컴퓨터의 로컬 대시보드에서 진행합니다. Google 로그인
+          화면에서 채널을 선택하고 다음 두 권한을 허용합니다.
+        </p>
+        <div class="cols">
+          <div>
+            <h3>채널 조회</h3>
+            <code>youtube.readonly</code>
+            <p>채널 ID를 대조해 게시 대상을 확인하고, 채널명과 구독자 수, 누적 조회수, 공개 영상 수를 표시합니다.</p>
+          </div>
+          <div>
+            <h3>영상 업로드</h3>
+            <code>youtube.upload</code>
+            <p>
+              운영자가 승인하면 예약 시각에 앱이 영상 파일과 제목, 설명, 태그, 공개 설정을 YouTube에 전송합니다. 즉시
+              게시도 별도로 선택할 수 있습니다.
+            </p>
+          </div>
+        </div>
+        <h3>연결을 관리하려면</h3>
+        <p>
+          채널에 게시하려면 로컬 앱이 실행 중이어야 합니다. Google 계정에서 앱 접근을 철회할 수 있습니다. 자세한 내용은
+          <a href="/privacy/">개인정보처리방침</a>과 <a href="/terms/">이용약관</a>에서 확인하세요.
+        </p>
+      </section>
+    </main>
+    <footer>
+      <b>Auto Creator</b>
+      <div>
+        <a href="https://github.com/jangjoocool/jangjoocool.github.io/issues/new">운영자에게 문의하기</a
+        ><small>문의는 GitHub에 공개됩니다. 개인정보, 인증 파일, 비밀번호나 토큰을 올리지 마세요.</small>
+      </div>
+    </footer>
+  </body>
+</html>
